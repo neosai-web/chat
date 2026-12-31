@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "MS PGothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  background-color: #f4f4f4;
+  color: #111;
+  margin: 0;
+  padding: 16px;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 16px 20px;
+  border: 1px solid #ccc;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-top: 0;
+  border-bottom: 2px solid #333;
+  padding-bottom: 6px;
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin: 20px 0 10px;
+}
+
+a {
+  color: #0033cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.thread-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.thread-list li {
+  padding: 8px 4px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.thread-meta {
+  font-size: 0.85rem;
+  color: #555;
+  white-space: nowrap;
+}
+
+.post {
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.post-header {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.post-name {
+  color: #008000;
+  font-weight: bold;
+}
+
+.post-meta {
+  color: #555;
+  margin-left: 6px;
+}
+
+.post-body {
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding-left: 16px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 6px 8px;
+  border: 1px solid #999;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  width: fit-content;
+  padding: 6px 16px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.notice {
+  background: #fff3cd;
+  border: 1px solid #ffeeba;
+  padding: 8px 12px;
+  margin: 12px 0;
+}
+
+.admin-actions {
+  margin-top: 6px;
+  display: flex;
+  gap: 8px;
+}
+
+.btn-danger {
+  background: #c00;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
+
+.btn-sub {
+  background: #555;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
