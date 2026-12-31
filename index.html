@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シンプル匿名掲示板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>シンプル匿名掲示板</h1>
+
+    <h2>スレッド一覧</h2>
+    <ul id="thread-list" class="thread-list">
+      <li>読み込み中...</li>
+    </ul>
+
+    <h2>新規スレッド作成</h2>
+    <form id="create-thread-form">
+      <input type="text" id="thread-title" placeholder="スレッドタイトル（必須・100文字以内）" maxlength="100" required>
+      <div class="form-row">
+        <input type="text" id="thread-name" placeholder="名前（省略時は名無しさん）" maxlength="50">
+      </div>
+      <textarea id="thread-body" placeholder="本文（必須・1000文字以内）" maxlength="1000" required></textarea>
+      <button type="submit" id="create-thread-btn">スレッドを作成</button>
+    </form>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
