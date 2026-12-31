@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スレッド | シンプル匿名掲示板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <p><a href="index.html">← スレッド一覧へ戻る</a></p>
+    <h1 id="thread-title-heading">読み込み中...</h1>
+
+    <div id="posts-container"></div>
+
+    <div id="closed-notice" class="notice" style="display: none;">
+      このスレッドは1000レスに達したため、書き込みできません。
+    </div>
+
+    <div id="reply-section">
+      <h2>レスを書き込む</h2>
+      <form id="reply-form">
+        <div class="form-row">
+          <input type="text" id="reply-name" placeholder="名前（省略時は名無しさん）" maxlength="50">
+          <input type="text" id="reply-mail" placeholder="メール（sageで上げない）" maxlength="50">
+        </div>
+        <textarea id="reply-body" placeholder="本文（必須・1000文字以内。>>1 のようにアンカー可）" maxlength="1000" required></textarea>
+        <button type="submit" id="reply-btn">書き込む</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
