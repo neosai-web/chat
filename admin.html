@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理者専用画面</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>管理者専用画面</h1>
+
+    <div id="login-section">
+      <p>管理者アカウントでログインしてください。</p>
+      <form id="login-form">
+        <input type="email" id="admin-email" placeholder="メールアドレス" required>
+        <input type="password" id="admin-password" placeholder="パスワード" required>
+        <button type="submit">ログイン</button>
+      </form>
+    </div>
+
+    <div id="admin-panel" style="display: none;">
+      <p>
+        ログイン中: <span id="admin-user-email"></span>
+        <button id="logout-btn" class="btn-sub" style="margin-left: 10px;">ログアウト</button>
+      </p>
+
+      <h2>スレッド管理</h2>
+      <ul id="admin-thread-list" class="thread-list"></ul>
+
+      <div id="admin-posts-section" style="display: none; margin-top: 20px;">
+        <h2 id="admin-selected-thread-title"></h2>
+        <div id="admin-posts-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
